@@ -1,0 +1,204 @@
+{
+  "home": {
+    "headline": "Backend & Full-Stack Engineer.",
+    "displayName": "Ravishan Liyanage",
+    "bioLine1": "Second-year CS undergraduate at University of Sri Jayewardenepura building APIs and web apps with Java, Spring Boot, SQL, and React.",
+    "bioLine2": "Currently exploring Python, Generative AI, and RAG pipelines. Built ContractLens and SkillProof.",
+    "ctaText": "View Projects",
+    "cvUrl": "/uploads/51d3163d-b692-461c-9dcd-3ec2ce4c31d8.pdf",
+    "avatarUrl": "/uploads/e81ce887-976d-4a76-8358-0937d4ece3e3.png",
+    "statusText": "Open to SWE Internships",
+    "githubHandle": "@Raviee21",
+    "githubUrl": "https://github.com/Raviee21",
+    "linkedinUrl": "https://www.linkedin.com/in/ravishan-liyanage",
+    "featuredTitle": "ContractLens",
+    "featuredDescription": "API breaking change detector comparing JSON responses with compatibility reports & change history.",
+    "featuredLiveUrl": "https://contractlens-tool.vercel.app",
+    "featuredImageUrl": "/uploads/e57d38fe-dc2c-4258-a8b8-409091251f74.png",
+    "roleText": "Aspiring Software Engineer"
+  },
+  "contact": {
+    "email": "ravishannov21@gmail.com",
+    "phone": "+94 71 949 5222",
+    "location": "Colombo, Sri Lanka",
+    "contactHeading": "Let's build something together.",
+    "contactText": "Currently open to software engineering internships, backend/full-stack collaborations, and open-source projects."
+  },
+  "summary": "Second-year Computer Science undergraduate at the University of Sri Jayewardenepura focused on backend engineering and API development. I build practical software with Java, Spring Boot, REST APIs, SQL, and React, while exploring Python, Generative AI, and Retrieval-Augmented Generation (RAG).",
+  "projects": [
+    {
+      "id": 1,
+      "title": "ContractLens – API Breaking Change Detector",
+      "role": "Full-Stack Developer",
+      "description": "Compares JSON API responses to catch removed or modified fields that could break client integrations.",
+      "highlights": [
+        "Detects breaking field removals and type/schema changes between API versions.",
+        "Provides compatibility reporting and API change-history tracking."
+      ],
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "REST APIs"
+      ],
+      "showSite": true,
+      "siteUrl": "https://contractlens-tool.vercel.app",
+      "showGithub": true,
+      "githubUrl": "https://github.com/Raviee21",
+      "showMore": false,
+      "moreUrl": null,
+      "imageUrl": "/uploads/21a971d4-799b-4158-8f9f-6fbe7ba49cde.png"
+    },
+    {
+      "id": 2,
+      "title": "SkillProof – AI-Assisted Developer Verification",
+      "role": "Project Developer",
+      "description": "Platform concept evaluating developer skills from real project code and GitHub evidence rather than resumes alone.",
+      "highlights": [
+        "Designed applicant and recruiter workflows with project analysis and candidate filtering.",
+        "Structured confidence-weighted competency scoring and feedback."
+      ],
+      "stack": [
+        "Python",
+        "Generative AI",
+        "RAG",
+        "React"
+      ],
+      "showSite": false,
+      "siteUrl": null,
+      "showGithub": true,
+      "githubUrl": "https://github.com/Raviee21",
+      "showMore": true,
+      "moreUrl": "https://lnkd.in/p/gRERYU-e",
+      "imageUrl": "/uploads/6ed243ff-2033-4a4c-9755-c5c3b5728ee2.png"
+    },
+    {
+      "id": 3,
+      "title": "Flood Relief Management System",
+      "role": "Team Project",
+      "description": "Web-based system for submitting and tracking disaster relief requests with dedicated user and admin workflows.",
+      "highlights": [
+        "Built authentication, request-status management, and administrative dashboard flows.",
+        "Implemented PDF report generation backed by MySQL."
+      ],
+      "stack": [
+        "PHP",
+        "JavaScript",
+        "MySQL",
+        "HTML/CSS"
+      ],
+      "showSite": false,
+      "siteUrl": null,
+      "showGithub": true,
+      "githubUrl": "https://github.com/Raviee21",
+      "showMore": true,
+      "moreUrl": "https://lnkd.in/p/gQgJaZSt",
+      "imageUrl": "/uploads/0d3a744f-beef-4cd9-a889-14506c5893b4.png"
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Java",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg"
+    },
+    {
+      "id": 2,
+      "name": "Spring Boot",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg"
+    },
+    {
+      "id": 3,
+      "name": "React",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg"
+    },
+    {
+      "id": 4,
+      "name": "Python",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg"
+    },
+    {
+      "id": 5,
+      "name": "JavaScript",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg"
+    },
+    {
+      "id": 6,
+      "name": "Node.js",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg"
+    },
+    {
+      "id": 7,
+      "name": "MySQL",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg"
+    },
+    {
+      "id": 8,
+      "name": "PHP",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg"
+    },
+    {
+      "id": 9,
+      "name": "Git",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg"
+    },
+    {
+      "id": 10,
+      "name": "Linux",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg"
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "name": "REST API (Intermediate)",
+      "issuer": "HackerRank",
+      "issued": "Nov 2026",
+      "credentialUrl": "https://www.hackerrank.com/certificates/3c5e26465726"
+    },
+    {
+      "id": 2,
+      "name": "Linux Unhatched",
+      "issuer": "Cisco",
+      "issued": "Nov 2026",
+      "credentialUrl": "https://www.credly.com/badges/e422afcd-ef07-4b84-80bc-934c892ba9ae/linked_in_profile"
+    },
+    {
+      "id": 3,
+      "name": "Java Foundations Professional Certificate",
+      "issuer": "JetBrains",
+      "issued": "Oct 2025",
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/831437362d8f3aae3271a6277d829f60f435d7fee1d87175237c79a7cf0c077a?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B9vmiCWO4Tei%2BW7SonVTM9g%3D%3D"
+    },
+    {
+      "id": 4,
+      "name": "Java Object-Oriented Programming",
+      "issuer": "Certificate",
+      "issued": "Oct 2025",
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/a5a08504c64a01c50b05a11d18189ff3bd4634e23442b5958d5470b4cdfc3a8c"
+    }
+  ],
+  "experiences": [
+    {
+      "id": 1,
+      "type": "EDUCATION",
+      "title": "B.Sc. in Computer Science, Statistics & Mathematics",
+      "organization": "University of Sri Jayewardenepura",
+      "dates": "Jan 2025 – 2028 (Expected)"
+    },
+    {
+      "id": 2,
+      "type": "EDUCATION",
+      "title": "G.C.E. Advanced Level",
+      "organization": "Combined Mathematics (A) · Physics (B) · Chemistry (C)",
+      "dates": "2024"
+    },
+    {
+      "id": 3,
+      "type": "EDUCATION",
+      "title": "G.C.E. Ordinary Level",
+      "organization": "9 A passes",
+      "dates": "2019"
+    }
+  ]
+}
