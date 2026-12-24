@@ -57,6 +57,9 @@ export function Avatar({ src, alt, isLoading = false }: AvatarProps) {
           src={src || "/profile-picture.jpg"}
           alt={alt}
           className="relative z-10 h-[108px] w-[108px] rounded-full object-cover object-top transition-transform duration-300 hover:scale-105"
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
       )}
 
